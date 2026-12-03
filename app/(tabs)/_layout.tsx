@@ -22,6 +22,14 @@ export default function TabLayout() {
       title: 'segredo',
     }}
   />
+
+  <Tabs.Screen
+    name="cofre"
+    options={{
+      title: 'Cofre',
+    }}
+  />
+
   <Tabs.Screen
     name="index"
     options={{
